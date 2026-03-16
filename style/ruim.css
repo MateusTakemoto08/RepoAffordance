@@ -1,0 +1,12 @@
+body {
+    font-family: Arial;
+    margin: 50px;
+}
+
+input {
+    border: none;
+}
+
+#entrar {
+    margin-top: 20px;
+}
